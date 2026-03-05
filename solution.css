@@ -5,7 +5,6 @@ body {
     flex-direction: column;
     height: 100vh;
     margin: 0;
-    overflow: hidden;
     font-family: Roboto, sans-serif;
 }
 
@@ -40,9 +39,14 @@ ul {
 }
 
 .hero{
+    display:flex;
     color:#f9faf8;
-    font-size: 48px;
-    font-weight: 900;
+    background-color: #1F2937;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 50px 100px;
+    gap: 60px;
 }
 
 .quote{
@@ -50,7 +54,7 @@ ul {
     color: #1f2937;
     display: flex;
     flex-direction: column;
-    padding: 50px 100px;   /* large spacing like the design */
+    padding: 30px 100px;   /* large spacing like the design */
 }
 
 .quote-text{
@@ -77,4 +81,107 @@ a {
 
 .main{
     flex:1;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* centers square + text */
+    text-align: center;
+}
+
+.illustration {
+  width: 150px;
+  height: 150px;
+  border: 4px solid #3882f6;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.info-title{
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.information{
+    display: flex;
+    flex-direction: column;
+    padding: 30px 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.cta-section {
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.cta-box {
+  background-color: #3882f6;
+  color: white;
+  padding: 40px 80px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 40px;
+}
+
+.cta-title {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.cta-subtext {
+  opacity: 0.9;
+}
+
+.cta-button,
+.hero-button {
+  background-color: #3882f6;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hero-left {
+  max-width: 450px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+
+.hero-text {
+  margin-bottom: 16px;
+}
+
+
+.hero-image {
+  background-color: #6b7280;
+  width: 500px;
+  height: 220px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
 }
