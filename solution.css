@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    display:flex;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    font-family: Roboto, sans-serif;
+}
+
+.header,
+.footer,
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    background-color: #1F2937;
+}
+
+.header,
+.footer {
+    font-size: 18px;
+    justify-content: space-between;
+    color: #e5e7eb;
+    padding: 16px;
+}
+
+.left-logo {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 16px
+}
+
+.hero{
+    color:#f9faf8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.quote{
+    background-color: #e5e7eb;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight:300;
+}
+
+.footer{
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+  /* this removes the line under our links */
+  text-decoration: none;
+  color: #e5e7eb
+}
+
+.main{
+    flex:1;
+}
